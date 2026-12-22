@@ -1,0 +1,10 @@
+# Entorno de Python
+.venv/
+__pycache__/
+*.pyc
+
+# Modelos y voces: cada persona los descarga al instalar
+voces/
+
+# Conversaciones privadas: NUNCA subirlas
+conversaciones/
