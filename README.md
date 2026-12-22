@@ -9,6 +9,7 @@
 ```
 
 ![Interfaz del profe de inglés](docs/captura.png)
+![Modo manos libres](docs/manos_libres.png)
 
 ---
 
